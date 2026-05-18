@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+credentials.json
+
+# Runtime state (generated at execution time)
+live/state/
+logs/
+
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+
+# Legacy patterns
+data/raw/
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
